@@ -1,0 +1,87 @@
+CompanyName,RoleTitle,RoleType,CTC_LPA,EligibleBranches,MinCGPA
+WTW,Insurance Consulting Analyst Engineer,Analytics,10,"CSE, IT",6.5
+Movate,Associate AI / ML Engineer Intern,Software,9,"CSE, IT, ECE",70%
+Movate,Data Engineer / BI Engineer Intern,Analytics,9,"CSE, IT, ECE",70%
+Movate,Data Analyst Intern,Analytics,9,"CSE, IT, ECE",70%
+Infrrd.ai,Trainee Software Development Engineer,Software,6,"CSE, MCA",6.0
+Swiggy,Data Science Intern,Analytics,Not Specified,"CSE, IT, ECE",7.0
+MIQ Digital,Graduate Technical Role,Software,12,"CSE, IT, ECE",8.0
+MUFG (Mitsubishi UFJ Financial Group),Graduate Technical Role,Software,20,"CSE, IT, ECE",7.5
+Trinity Touch Pvt. Ltd.,Graduate Engineer Trainee,Core,4,"EEE, Instrumentation",7.0
+Accordion India,Graduate Technical Role,Software,6.5,"CSE, IT, ECE",6.0
+Euler Motors,Graduate Engineer Role,Core,6,"CSE, IT, ECE, EEE, Mechanical",6.0
+Xeno,Tech Intern,Software,12,Not Specified,6.0
+BalkanID,Full Stack Engineering Intern,Software,80,"CSE, IT",8.0
+Cisco,Data Science Intern,Analytics,Not Specified,"CSE, IT, ECE",6.0
+Deloitte,Graduate Analyst Role,Analytics,Not Specified,Not Specified,6.0
+AMD India PVT LTD,Co-Op / Intern (B.Tech),Core,13.42,"ECE, EEE",7.5
+AMD India PVT LTD,Co-Op / Intern (B.Tech),Software,13.42,"CSE, ECE, EEE",7.5
+Natwest,Graduate Technical Role,Software,15,"CSE, IT, ECE, EEE",7.0
+Toshiba Software India,Firmware Development Engineer,Software,10.05,"CSE, IT, ECE",7.0
+JSW Group,Graduate Engineer Trainee,Core,Not Specified,Not Specified,Not Specified
+ExxonMobil,Discipline Engineer / Data Analyst,Core,13.49,"Mechanical, EEE, Instrumentation, Chemical",7.0
+Amazon,Business Analyst Intern,Analytics,Not Specified,"Analytics, Data Science, Statistics, Mathematics",6.0
+Siemens Technology and Services Pvt Ltd,Technical Intern,Core,Not Specified,"CSE, EEE, Mechanical, Civil, Physics",7.0
+Goldman Sachs,Seasonal Analyst,Software,10.5,"CSE, IT",6.5
+ALSTOM,Graduate Engineer Trainee (GET),Core,6.80,"ECE, EEE, Mechanical",6.0
+Cadence Design Systems,Application Engineer Intern,Core,20.5,"ECE, EEE",9.0
+Tredence,Data Science Role,Analytics,12,"CSE, IT, ECE",6.0
+Tredence,Data Engineering Role,Analytics,10,"CSE, IT, ECE",6.0
+Fastenal,Graduate Technical Role,Software,17,"CSE, IT, MCA",85%
+Zluri,Software Engineer Intern,Software,Not Specified,"CSE, IT",7.0
+Ixana,Silicon Validation Engineer,Core,18,"CSE, ECE, EEE",9.0
+Siemens Energy,Graduate Engineer Role (B.Tech),Core,6,"Civil, EEE, ECE, Mechanical, Chemical",6.0
+Siemens Energy,Graduate Engineer Role (M.Tech),Core,9,"Civil, EEE, ECE",6.0
+Western Digital,Graduate Technical Role,Software,15,"CSE, IT",7.5
+Honeywell,Technical Internship,Core,10,"ECE, EEE, Mechanical, Chemical",6.0
+Honeywell,Technical Internship,Software,10,"CSE",6.0
+"Chubb Business Services, Ltd India",Graduate Technical Role,Software,10,"CSE, IT",7.0
+Bain Capability Network,Analyst Intern,Analytics,Not Specified,"CSE, IT, ECE, EEE, Mechanical, Chemical, Civil",6.0
+RT Camp,Associate Software Engineer,Software,12,"CSE, IT",Not Specified
+Nutanix,Graduate Technical Role,Software,19.15,"CSE, IT, ECE",6.0
+Syncron,Software Engineering Intern - ML,Software,11.5,"CSE, IT, ECE",6.0
+Syncron,Software Engineering Intern - Backend,Software,11.5,"CSE, IT, ECE",6.0
+Syncron,Quality Engineer Intern,Software,11.5,"CSE, IT, ECE",6.0
+Nielsen,Graduate Technical Role,Software,15,"CSE, IT, ECE",7.5
+Tekion India Pvt Ltd,Software Engineer,Software,20,CSE,7.0
+Bajaj Finserv Health Ltd,Technical Internship,Software,12,"CSE, ECE, EEE",8.0
+Verizon,Graduate Technical Role,Software,9.01,"CSE, IT",7.0
+Hashira,Graduate Technical Role,Software,22,"CSE, IT",6.5
+UBS,Tech Graduate Program,Software,12.5,"CSE, IT",7.0
+ZS Associates,Decision Analytics Associate (DAA),Analytics,14.15,"CSE, IT, ECE, EEE, Mechanical, Chemical, Civil",7.0
+ZS Associates,Business Technology Solutions Associate (BTSA),Software,14.15,"CSE, IT, ECE, EEE",7.0
+Shipsy,Software Engineer Intern,Software,14,"CSE, IT",Not Specified
+Shipsy,Growth Intern,Other,14,"CSE, IT",Not Specified
+Trilogy Innovations,Software Development Engineer,Software,32.5,"CSE, IT, ECE, EEE, Mechanical, Chemical, Civil, MCA",Not Specified
+Société Générale,Associate Data Scientist,Analytics,12.21,"CSE, IT, ECE, EEE, Instrumentation, MCA",7.0
+Société Générale,Software Engineer,Software,12.21,"CSE, IT, ECE, EEE, Instrumentation, MCA",7.0
+Société Générale,Cyber Security Analyst,Software,12.21,"CSE, IT, ECE, EEE, Instrumentation, MCA",7.0
+McDermott Engineering Services,Associate Engineer,Core,7.5,"Instrumentation, Chemical",8.5
+BLACKROCK,Software Engineering Intern,Software,18,"CSE, IT, ECE, EEE, Mechanical, Chemical, Civil",7.5
+BLACKROCK,Aladdin Data Intern,Analytics,18,"CSE, IT, ECE, EEE, Mechanical, Chemical, Civil",7.5
+BLACKROCK,Digital Workplace Engineering Intern,Software,18,"CSE, IT, ECE, EEE, Mechanical, Chemical, Civil",7.5
+Value Creed,Graduate Technical Role,Software,10,CSE,9.0
+ProcDNA Analytics Pvt. Ltd,Business Analyst,Analytics,11.74,"CSE, IT, ECE, EEE, Mechanical, Chemical, Civil",7.0
+Sabre,Graduate Technical Role,Software,16.845,"CSE, IT, ECE, EEE",6.0
+Bottomline,Graduate Technical Role,Software,14,"CSE, IT",8.0
+American Express,Graduate Technical Role,Software,20.65,"CSE, IT",7.0
+Workday India Pvt. Ltd.,Associate Software Development Engineer,Software,23.14,"CSE, IT",8.0
+Zanskar Tech Pvt. Ltd.,SDE Intern,Software,Not Specified,"CSE, IT",8.5
+Zynga,Software Engineer Intern,Software,Not Specified,"CSE, IT, ECE, EEE, Instrumentation",7.0
+Human Resocia co. Ltd,Graduate Technical Role,Software,24.14,"CSE, IT, MCA",8.8
+DELL TECHNOLOGIES,Graduate Technical Role,Software,13.725,"CSE, IT",6.0
+Saviynt,Associate Engineer,Software,20,"CSE, IT, ECE",9.0
+Ather Energy,Graduate Engineer Role,Core,Not Specified,"Mechanical, EEE, Instrumentation, ECE",7.0
+IDFC FIRST Bank,Application Engineer,Software,16,"CSE, IT",6.0
+Schneider Electric,Graduate Engineer Role (B.Tech),Core,12,"CSE, IT, ECE, EEE, Mechanical, Instrumentation",6.5
+Schneider Electric,Graduate Engineer Role (B.Tech),Software,12,"CSE, IT, ECE, EEE, Mechanical, Instrumentation",6.5
+Volvo,Associate Graduate Engineer,Other,7.5,"CSE, IT, ECE",65%
+Varroc Engineering Lts,Graduate Engineer Role,Core,12.5,"ECE, EEE, Instrumentation, Mechanical",7.0
+LSEG (London stock exchange Group),Graduate Technical Role,Other,11.53,"CSE, IT, ECE",7.5
+Watchguard,Full Stack Intern,Software,10.05,"CSE, IT, ECE",8.0
+Wells Fargo,Technology Program Analyst,Software,24,"CSE, IT, ECE",9.0
+Meesho,Graduate Technical Role,Software,Not Specified,"CSE, IT, ECE, EEE, Instrumentation",7.0
+Okta,Graduate Technical Role,Software,27.94,CSE,7.0
+ION Group,Software Developer,Software,17.3,"CSE, IT, ECE",7.5
+ION Group,Technical Analyst,Software,17.3,"CSE, IT, ECE",7.5
+ION Group,Data Science Analyst,Analytics,17.3,"CSE, IT, ECE",7.5
